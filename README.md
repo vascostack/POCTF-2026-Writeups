@@ -70,4 +70,4 @@ This repository contains challenge writeups, exploitation scripts, technical ana
 
 ---
 
-*POCTF 2026 — Personal Competition Archive*
+*POCTF 2026 Personal Competition Archive*
